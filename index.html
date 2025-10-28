@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script defer src="script.js"></script>
+    <link rel="stylesheet" href="styles.css" />
+  <title>Guess 1 to 50</title>
+</head>
+<img class="img" src="./per_scholas.png" alt="Per Scholas logo" width="440" />
+<body>
+  <main>
+    <h1>Guess the secret number to win a prize! </h1>
+    <h4>(By Dewan Mahmud, Per Scholas Student)</h4>
+    <p>Secret number is between <strong>1 to 50</strong>. </p>
+    <p><span class="text">You have <strong>10</strong> tries.</span> </p>
+
+    <!-- I made labels for better accessibility -->
+    <label for="guess">Your guess:</label>
+    <input id="guess" type="number" min="1" max="50" placeholder="Enter 1 to 50" />
+    <br /><br />
+
+    <!-- I made buttons -->
+
+    <button id="guessBtn" onclick="playGame()">Guess</button>
+
+    <!-- this is my messages area -->
+    <p id="msg">Your result will appear here.</p>
+
+    <!-- counter -->
+    <p>Guesses: <span id="used">0 </span> / 10</p> 
+    
+    <!-- ref https://stackoverflow.com/questions/40712589/span-id-sample0-span-to-new-input-box -->
+     
+    <!-- ref https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Roles/Alert_role -->
+
+  </main>
+</body>
+</html>
+
